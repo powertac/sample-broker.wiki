@@ -4,4 +4,4 @@ As of the 1.9.0 release, the broker design offers some basic parameter configura
 
 ## Configuring the set and timing of offered tariffs
 
-The 1.9.0 broker contains a method `PortfolioManagerService.improveTariffs()` in which new hardcoded tariffs are offered at hardcoded times during a sim run.
+The 1.9.0 broker contains a method `PortfolioManagerService.improveTariffs()` in which new hardcoded tariffs are offered at hardcoded times during a sim run. So if we want to configure this behavior, we would need to specify timing and content of tariff offerings in a configuration file.
